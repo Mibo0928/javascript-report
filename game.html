@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>養寵物 寵物小屋</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md bg-light navbar-light fixed-top">
+  <a class="navbar-brand" href="index.html">寵物小屋</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">首頁</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="pets.html">寵物圖鑑</a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="game.html">養寵物</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<section id="game">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-12">
+        <h1>養寵物</h1>
+        <hr/>
+      </div>
+      <!-- 選寵物區：按「開始養」之後會藏起來 -->
+      <div id="setup-area" class="col-md-6 col-lg-4">
+      <select id="pet-type" class="form-control mb-2">
+        <option value="img/englandshorty.webp">🐱 小貓米</option>
+        <option value="img/dog.jpg">🐶 狗勾</option>
+        <option value="img/rabbit.jpg">🐰 小兔嘰</option>
+      </select>
+      <input type="text" id="name-input" placeholder="幫牠取個名字" class="form-control mb-2">
+      <button id="start-btn" class="btn btn-primary">開始養</button>
+</div>
+      <div id="game-area" class="col-12" style="display: none;">
+      <div class="row">
+      <!-- 左欄：寵物 -->
+      <div class="col-sm-6 text-center">
+        <img id="pet-img" src="img/englandshorty.webp" alt="寵物" class="game-photo">
+        <h2 id="pet-name">小貓米</h2>
+        <p id="pet-status" class="lead"></p>
+      </div>
+
+      <!-- 右欄：數值和按鈕 -->
+      <div class="col-sm-6">
+        <p>飽足度：<span id="hunger">50</span></p>
+        <p>心情：<span id="mood">50</span></p>
+        <button id="feed-btn" class="btn btn-primary">🍖 餵食</button>
+        <button id="play-btn" class="btn btn-success">🎾 玩耍</button>
+        </div>
+      </div>
+      </div>
+
+      <!-- 訊息區：放在兩個區塊外面，隨時都看得到 -->
+      <div class="col-12">
+        <p id="message" class="mt-3">選一隻寵物，幫牠取個名字吧！</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

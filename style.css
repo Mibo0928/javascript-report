@@ -1,0 +1,42 @@
+body{
+  padding-top: 60px;
+}
+
+/* 圖鑑頁：卡片圖片統一高度，整張照片完整顯示不裁切 */
+.pet-photo{
+  height: 260px;
+  object-fit: contain;   /* contain：完整放進框裡；cover：填滿框但會裁切 */
+  background-color: #f8f9fa;   /* 照片兩側空出來的地方用淺灰色填滿 */
+}
+
+/* 圖鑑頁：還沒有照片時，用 emoji 當作圖片 */
+.pet-placeholder{
+  font-size: 120px;
+  text-align: center;
+  line-height: 260px;
+  background-color: #f8f9fa;
+}
+
+/* 首頁輪播：照片固定高度、完整顯示，背景色寫在每張 carousel-item 上 */
+.hero-photo{
+  display: block;
+  height: 420px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* 首頁輪播：文字底下加半透明黑底，淺色照片上也看得清楚 */
+.hero-caption{
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 12px;
+  padding: 10px 20px;
+}
+
+/* 遊戲頁：寵物照片，最高 300px、完整顯示、圓角 */
+.game-photo{
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寵物圖鑑</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md bg-light navbar-light fixed-top">
+  <a class="navbar-brand" href="index.html">寵物小屋</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">首頁</a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="pets.html">寵物圖鑑</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="game.html">養寵物</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<section id="pets">
+  <div class="container">
+    <div class="row">
+      <!-- 標題區 -->
+      <div class="col-12">
+        <h1>寵物圖鑑</h1>
+        <p class="lead">先認識牠們，再決定要養哪一隻吧！</p>
+        <hr/>
+      </div>
+
+      <!-- 小貓米 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="img/englandshorty.webp" class="card-img-top pet-photo" alt="英國短毛貓">
+          <div class="card-body">
+            <h5 class="card-title">🐱 小貓米</h5>
+            <h6 class="card-subtitle mb-2 text-muted">英國短毛貓</h6>
+            <p class="card-text">小貓米擁有圓圓的臉龐、胖嘟嘟的身體，以及柔軟濃密的短毛，看起來就像一顆可愛的毛球！牠們個性溫和、安靜又親人，通常不會過度黏人，但喜歡待在主人身邊。平時活動量適中，適合在家中悠閒生活，是非常受歡迎的家庭伴侶貓。</p>
+            <p class="card-text"><small>❤️ 喜歡：曬太陽、逗貓棒、紙箱</small></p>
+            <a href="game.html" class="btn btn-primary">我要養牠!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 狗勾 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="img/dog.jpg" class="card-img-top pet-photo" alt="狗狗">
+          <div class="card-body">
+            <h5 class="card-title">🐶 狗勾</h5>
+            <h6 class="card-subtitle mb-2 text-muted">狗狗</h6>
+            <p class="card-text">狗勾熱情又忠心，看到主人回家就會搖著尾巴衝過來迎接！牠們精力充沛、喜歡到處跑跳，也很聰明，只要耐心教導，就能學會坐下、握手等小技巧。需要每天散步和陪伴，是最貼心的好夥伴。</p>
+            <p class="card-text"><small>❤️ 喜歡：散步、丟球遊戲、被摸頭</small></p>
+            <a href="game.html" class="btn btn-primary">我要養牠!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 小兔嘰 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="img/rabbit.jpg" class="card-img-top pet-photo" alt="兔子">
+          <div class="card-body">
+            <h5 class="card-title">🐰 小兔嘰</h5>
+            <h6 class="card-subtitle mb-2 text-muted">兔子</h6>
+            <p class="card-text">小兔嘰有一對長長的耳朵和毛茸茸的短尾巴，安靜又溫柔。牠們有點膽小，剛到新環境時需要時間適應，但熟悉之後會在主人身邊開心地跳來跳去。喜歡啃東西，要準備充足的牧草讓牠磨牙。</p>
+            <p class="card-text"><small>❤️ 喜歡：牧草、紅蘿蔔、安靜的角落</small></p>
+            <a href="game.html" class="btn btn-primary">我要養牠!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 照顧指南：說明遊戲規則 -->
+      <div class="col-12">
+        <h2>照顧指南</h2>
+        <hr/>
+        <ul>
+          <li>🍖 <strong>餵食</strong>：飽足度 +20</li>
+          <li>🎾 <strong>玩耍</strong>：心情 +20，但會消耗飽足度 10</li>
+          <li>⏰ <strong>時間經過</strong>：每 3 秒飽足度 -3、心情 -2，要記得常常照顧牠！</li>
+          <li>😆 飽足度和心情都在 70 以上時，寵物會超開心</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </body>
+</html>
